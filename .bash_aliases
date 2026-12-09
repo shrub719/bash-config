@@ -16,7 +16,3 @@ alias dog="echo ' ^
   /--'"
 alias bark="dog '    <'"
 
-function p() {
-    cd "$HOME/projects/$1"
-}
-
