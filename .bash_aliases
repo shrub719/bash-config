@@ -16,3 +16,8 @@ alias dog="echo ' ^
   /--'"
 alias bark="dog '    <'"
 
+alias nvi=nvim
+alias nvm=nvim
+alias nivm=nvim
+alias nimv=nvim
+
