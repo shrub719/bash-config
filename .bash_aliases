@@ -21,3 +21,8 @@ alias nvm=nvim
 alias nivm=nvim
 alias nimv=nvim
 
+function gr() {
+    git remote add origin gh:$1
+    git remote set-url origin --add cb:$1
+}
+
