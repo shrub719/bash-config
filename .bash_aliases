@@ -23,7 +23,7 @@ alias nimv=nvim
 
 function gr() {
     git remote add origin gh:$1
-    git remote set-url origin --add cb:$1
+    git remote set-url origin --add cb:$1.git
 }
 
 function path() {
