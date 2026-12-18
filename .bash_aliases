@@ -26,3 +26,7 @@ function gr() {
     git remote set-url origin --add cb:$1
 }
 
+function path() {
+    export PATH=$PWD/$1:$PATH
+}
+
